@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>校园食堂菜品推荐与排队预测平台</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>校园食堂 · 菜品推荐与排队预测</h1>
+    <div class="user-box">
+      <label>当前学生：</label>
+      <select id="student-select"></select>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>① 为你推荐</h2>
+      <p class="hint" id="rec-hint">按口味偏好、评分与热度综合排序</p>
+      <ul id="rec-list" class="dish-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>② 排队情况与预测</h2>
+      <div class="canteen-tabs" id="canteen-tabs"></div>
+      <div class="queue-summary" id="queue-summary">加载中…</div>
+      <canvas id="queue-chart" width="720" height="260"></canvas>
+      <p class="hint">预测基于历史同时段均值并按当前实际人数实时缩放</p>
+    </section>
+
+    <section class="card">
+      <h2>③ 全部菜品</h2>
+      <table id="dish-table">
+        <thead>
+          <tr><th>菜品</th><th>食堂</th><th>分类</th><th>价格</th><th>标签</th><th>评分</th><th></th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
