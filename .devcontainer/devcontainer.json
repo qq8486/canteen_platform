@@ -1,0 +1,16 @@
+{
+  "name": "Campus Canteen Platform",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {},
+  "postCreateCommand": "pip install --no-cache-dir -r requirements.txt",
+  "postStartCommand": "echo '启动命令: uvicorn app.main:app --host 0.0.0.0 --port 8000'",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Canteen Web/API", "onAutoForward": "notify" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python", "ms-python.vscode-pylance"]
+    }
+  }
+}
