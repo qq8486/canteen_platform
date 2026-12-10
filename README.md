@@ -24,7 +24,9 @@ uvicorn app.main:app --host 0.0.0.0 --port 8000
 # http://localhost:8000
 ```
 
-GitHub Codespaces：仓库内置 `.devcontainer/devcontainer.json`，创建 Codespace 后会自动安装依赖并转发 8000 端口，执行上面的第 2 步即可访问。
+Windows 可直接双击 `启动.bat`；Linux / macOS / Codespaces 执行 `bash start.sh`。
+
+GitHub Codespaces：仓库内置 `.devcontainer/devcontainer.json`，创建 Codespace 后会自动安装依赖并转发 8000 端口，执行 `bash start.sh` 即可访问。
 
 ## 运行测试
 
